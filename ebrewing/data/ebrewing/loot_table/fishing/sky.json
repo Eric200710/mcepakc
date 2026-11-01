@@ -72,7 +72,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "sky",
                     "fish"
                   ]
@@ -154,7 +154,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "sky",
                     "fish",
                     "king"
@@ -237,7 +237,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "sky",
                     "glowing",
                     "fish"
@@ -325,7 +325,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "sky",
                     "glowing",
                     "fish",
@@ -404,7 +404,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "sky",
                     "fish"
                   ]
@@ -491,7 +491,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "sky",
                     "fish",
                     "king"

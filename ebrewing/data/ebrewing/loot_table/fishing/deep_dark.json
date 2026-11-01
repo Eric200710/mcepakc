@@ -77,7 +77,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "deep_dark",
                     "abyss",
                     "fish"
@@ -165,7 +165,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "deep_dark",
                     "abyss",
                     "fish",
@@ -238,7 +238,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "deep_dark",
                     "abyss",
                     "fish"
@@ -315,7 +315,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "deep_dark",
                     "abyss",
                     "fish",
@@ -394,7 +394,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "deep_dark",
                     "abyss",
                     "fruit",
@@ -483,7 +483,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "deep_dark",
                     "abyss",
                     "fruit",
@@ -578,7 +578,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "deep_dark",
                     "mutant",
                     "fish"
@@ -676,7 +676,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "deep_dark",
                     "mutant",
                     "fish",
@@ -775,7 +775,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "deep_dark",
                     "ancient",
                     "mutant",

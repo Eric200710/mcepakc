@@ -72,7 +72,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "shallow_ocean",
                     "fish"
                   ]
@@ -159,7 +159,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "shallow_ocean",
                     "fish",
                     "king"
@@ -242,7 +242,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "shallow_ocean",
                     "fish"
                   ]
@@ -329,7 +329,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "shallow_ocean",
                     "fish",
                     "king"
@@ -407,7 +407,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "shallow_ocean",
                     "fish"
                   ]
@@ -489,7 +489,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "shallow_ocean",
                     "fish",
                     "king"
@@ -567,7 +567,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "shallow_ocean",
                     "fish"
                   ]
@@ -649,7 +649,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "shallow_ocean",
                     "fish",
                     "king"
@@ -727,7 +727,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "shallow_ocean",
                     "subnautica",
                     "fish"
@@ -820,7 +820,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "shallow_ocean",
                     "subnautica",
                     "fish",
@@ -888,7 +888,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "river",
                     "shallow_ocean",
                     "fish"
@@ -960,7 +960,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "river",
                     "shallow_ocean",
                     "fish",
@@ -1028,7 +1028,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "warm_ocean",
                     "shallow_ocean",
                     "tropical_fish",
@@ -1101,7 +1101,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "warm_ocean",
                     "shallow_ocean",
                     "tropical_fish",

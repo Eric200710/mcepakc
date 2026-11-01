@@ -72,7 +72,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "frozen_ocean",
                     "fish"
                   ]
@@ -159,7 +159,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "frozen_ocean",
                     "fish",
                     "king"
@@ -237,7 +237,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "frozen_ocean",
                     "protected",
                     "fish"
@@ -320,7 +320,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "frozen_ocean",
                     "protected",
                     "fish",
@@ -399,7 +399,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "frozen_ocean",
                     "subnautica",
                     "fish"
@@ -492,7 +492,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "frozen_ocean",
                     "subnautica",
                     "fish",
@@ -571,7 +571,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "frozen_ocean",
                     "fish"
                   ]
@@ -658,7 +658,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "frozen_ocean",
                     "fish",
                     "king"

@@ -55,7 +55,7 @@
                   "sound": "entity.generic.eat"
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "river",
                     "salmon",
                     "fish"
@@ -138,7 +138,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "river",
                     "salmon",
                     "fish",
@@ -217,7 +217,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "river",
                     "salmon",
                     "fish"
@@ -300,7 +300,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "river",
                     "salmon",
                     "fish",
@@ -368,7 +368,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "river",
                     "shallow_ocean",
                     "fish"
@@ -440,7 +440,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "river",
                     "shallow_ocean",
                     "fish",
@@ -508,7 +508,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "river",
                     "cold_ocean",
                     "fish"
@@ -580,7 +580,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "river",
                     "cold_ocean",
                     "fish",
@@ -648,7 +648,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "river",
                     "tropical_fish",
                     "fish"
@@ -720,7 +720,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "river",
                     "tropical_fish",
                     "fish",

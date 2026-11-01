@@ -72,7 +72,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "vegetable",
                     "special_bait",
                     "fish"
@@ -160,7 +160,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "vegetable",
                     "special_bait",
                     "fish",
@@ -239,7 +239,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "vegetable",
                     "special_bait",
                     "fish"
@@ -322,7 +322,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "vegetable",
                     "special_bait",
                     "fish",
@@ -401,7 +401,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "vegetable",
                     "special_bait",
                     "fish"
@@ -489,7 +489,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "vegetable",
                     "special_bait",
                     "fish",
@@ -568,7 +568,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "vegetable",
                     "special_bait",
                     "fish"
@@ -651,7 +651,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "vegetable",
                     "special_bait",
                     "fish",
@@ -730,7 +730,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "vegetable",
                     "special_bait",
                     "fish"
@@ -813,7 +813,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "vegetable",
                     "special_bait",
                     "fish",
@@ -892,7 +892,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "fruit",
                     "special_bait",
                     "fish"
@@ -980,7 +980,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "fruit",
                     "special_bait",
                     "fish",
@@ -1053,7 +1053,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "fruit",
                     "special_bait",
                     "fish"
@@ -1130,7 +1130,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "fruit",
                     "special_bait",
                     "fish",
@@ -1209,7 +1209,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "fruit",
                     "special_bait",
                     "fish"
@@ -1297,7 +1297,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "fruit",
                     "special_bait",
                     "fish",
@@ -1376,7 +1376,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "fruit",
                     "special_bait",
                     "fish"
@@ -1464,7 +1464,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "fruit",
                     "special_bait",
                     "fish",
@@ -1543,7 +1543,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "fruit",
                     "special_bait",
                     "fish"
@@ -1631,7 +1631,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "fruit",
                     "special_bait",
                     "fish",
@@ -1715,7 +1715,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "fruit",
                     "special_bait",
                     "fish"
@@ -1808,7 +1808,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "fruit",
                     "special_bait",
                     "fish",
@@ -1887,7 +1887,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "tropical_fish",
                     "special_bait",
                     "fish"
@@ -1975,7 +1975,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "tropical_fish",
                     "special_bait",
                     "fish",
@@ -2054,7 +2054,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "cod",
                     "special_bait",
                     "fish"
@@ -2137,7 +2137,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "cod",
                     "special_bait",
                     "fish",
@@ -2221,7 +2221,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "pufferfish",
                     "special_bait",
                     "fish"
@@ -2319,7 +2319,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "pufferfish",
                     "special_bait",
                     "fish",
@@ -2403,7 +2403,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "salmon",
                     "special_bait",
                     "fish"
@@ -2496,7 +2496,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "salmon",
                     "special_bait",
                     "fish",
@@ -2564,7 +2564,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "warm_ocean",
                     "shallow_ocean",
                     "tropical_fish",
@@ -2637,7 +2637,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "warm_ocean",
                     "shallow_ocean",
                     "tropical_fish",
@@ -2706,7 +2706,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "river",
                     "tropical_fish",
                     "fish"
@@ -2778,7 +2778,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "river",
                     "tropical_fish",
                     "fish",

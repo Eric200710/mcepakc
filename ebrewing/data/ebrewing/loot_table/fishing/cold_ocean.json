@@ -55,7 +55,7 @@
                   "sound": "entity.generic.eat"
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "cold_ocean",
                     "cod",
                     "fish"
@@ -138,7 +138,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "cold_ocean",
                     "cod",
                     "fish",
@@ -217,7 +217,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "cold_ocean",
                     "fish"
                   ]
@@ -304,7 +304,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "cold_ocean",
                     "fish",
                     "king"
@@ -382,7 +382,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "cold_ocean",
                     "ancient",
                     "fish"
@@ -470,7 +470,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "cold_ocean",
                     "ancient",
                     "fish",
@@ -538,7 +538,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "river",
                     "cold_ocean",
                     "fish"
@@ -610,7 +610,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "river",
                     "cold_ocean",
                     "fish",

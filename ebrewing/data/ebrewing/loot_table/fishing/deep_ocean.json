@@ -56,7 +56,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "deep_ocean",
                     "crab",
                     "shrimp"
@@ -123,7 +123,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "deep_ocean",
                     "crab",
                     "shrimp",
@@ -202,7 +202,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "deep_ocean",
                     "fish"
                   ]
@@ -284,7 +284,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "deep_ocean",
                     "fish",
                     "king"
@@ -362,7 +362,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "deep_ocean",
                     "fish"
                   ]
@@ -449,7 +449,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "deep_ocean",
                     "fish",
                     "king"
@@ -527,7 +527,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "deep_ocean",
                     "glowing",
                     "fish"
@@ -610,7 +610,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "deep_ocean",
                     "glowing",
                     "fish",
@@ -689,7 +689,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "deep_ocean",
                     "glowing",
                     "deep_ocean",
@@ -773,7 +773,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "deep_ocean",
                     "glowing",
                     "deep_ocean",
@@ -853,7 +853,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "deep_ocean",
                     "fish"
                   ]
@@ -935,7 +935,7 @@
                   ]
                 },
                 "minecraft:custom_data": {
-                  "fish_tags": [
+                  "ebrewtag": [
                     "deep_ocean",
                     "fish",
                     "king"
