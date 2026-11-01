@@ -14,7 +14,7 @@
       }
     },
     "title": "玄武神甲精釀",
-    "description": "📝【配方】糖 × 1 + 烈焰粉 × 2 + 海龜殼 × 1\n🧪【效果】抗性 III (20秒) + 緩速 IV (20秒)\n🏷️【標籤】原版藥水 (potion), turtle_master (turtle_master), 紫色 (purple)",
+    "description": "📝【配方】糖 × 1 + 烈焰粉 × 2 + 海龜殼 × 1\n🧪【效果】抗性 III (20秒) + 緩速 IV (20秒)\n🏷【標籤】原版藥水 (potion), turtle_master (turtle_master), 紫色 (purple)",
     "frame": "task",
     "announce_to_chat": true,
     "show_toast": true,

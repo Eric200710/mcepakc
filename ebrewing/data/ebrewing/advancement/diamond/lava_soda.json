@@ -14,7 +14,7 @@
       }
     },
     "title": "熔岩汽水",
-    "description": "📝【配方】遠古遺骸 × 1 + 熔岩桶 × 1\n🧪【效果】力量 V + 挖掘急迫 XV + 抗火 (8分鐘) ⚠️附帶立即傷害 IV\n🏷️【標籤】傳奇 (legendary), lava (lava), 黑色 (black)",
+    "description": "📝【配方】遠古遺骸 × 1 + 熔岩桶 × 1\n🧪【效果】力量 V + 挖掘急迫 XV + 抗火 (8分鐘) ⚠附帶立即傷害 IV\n🏷【標籤】傳奇 (legendary), lava (lava), 黑色 (black)",
     "frame": "task",
     "announce_to_chat": true,
     "show_toast": true,

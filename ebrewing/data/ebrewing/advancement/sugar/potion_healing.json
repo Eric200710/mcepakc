@@ -14,7 +14,7 @@
       }
     },
     "title": "翡翠甘露西瓜飲",
-    "description": "📝【配方】糖 × 1 + 烈焰粉 × 2 + 閃爍西瓜片 × 1\n🧪【效果】瞬間治療 II\n🏷️【標籤】原版藥水 (potion), healing (healing), 紅色 (red)",
+    "description": "📝【配方】糖 × 1 + 烈焰粉 × 2 + 閃爍西瓜片 × 1\n🧪【效果】瞬間治療 II\n🏷【標籤】原版藥水 (potion), healing (healing), 紅色 (red)",
     "frame": "task",
     "announce_to_chat": true,
     "show_toast": true,

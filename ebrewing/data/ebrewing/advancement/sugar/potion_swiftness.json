@@ -14,7 +14,7 @@
       }
     },
     "title": "疾風糖風暴",
-    "description": "📝【配方】糖 × 1 + 烈焰粉 × 2 + 糖 × 1\n🧪【效果】速度 II (1.5分鐘)\n🏷️【標籤】原版藥水 (potion), swiftness (swiftness), 淺藍色 (light_blue)",
+    "description": "📝【配方】糖 × 1 + 烈焰粉 × 2 + 糖 × 1\n🧪【效果】速度 II (1.5分鐘)\n🏷【標籤】原版藥水 (potion), swiftness (swiftness), 淺藍色 (light_blue)",
     "frame": "task",
     "announce_to_chat": true,
     "show_toast": true,

@@ -14,7 +14,7 @@
       }
     },
     "title": "潮汐碧濤海泉",
-    "description": "📝【配方】糖 × 1 + 烈焰粉 × 2 + 河豚 × 1\n🧪【效果】水下呼吸 I (3.0分鐘)\n🏷️【標籤】原版藥水 (potion), water_breathing (water_breathing), 藍色 (blue)",
+    "description": "📝【配方】糖 × 1 + 烈焰粉 × 2 + 河豚 × 1\n🧪【效果】水下呼吸 I (3.0分鐘)\n🏷【標籤】原版藥水 (potion), water_breathing (water_breathing), 藍色 (blue)",
     "frame": "task",
     "announce_to_chat": true,
     "show_toast": true,

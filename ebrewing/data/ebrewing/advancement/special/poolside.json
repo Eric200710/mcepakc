@@ -21,7 +21,7 @@
       }
     },
     "title": "沁藍夏日泳池特調",
-    "description": "📝【配方】沙子 × 1\n🧪【效果】海豚恩賜 (3分) + 水下呼吸 (3分) + 速度 II (2分)\n🏷️【標籤】特調 (special_brew), 青色 (cyan)",
+    "description": "📝【配方】沙子 × 1\n🧪【效果】海豚恩賜 (3分) + 水下呼吸 (3分) + 速度 II (2分)\n🏷【標籤】特調 (special_brew), 青色 (cyan)",
     "frame": "task",
     "announce_to_chat": true,
     "show_toast": true,

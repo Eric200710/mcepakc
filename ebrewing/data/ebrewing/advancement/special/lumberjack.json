@@ -21,7 +21,7 @@
       }
     },
     "title": "伐木人特調",
-    "description": "📝【配方】橡木原木 × 1\n🧪【效果】挖掘急迫 IV (3分)\n🏷️【標籤】特調 (special_brew), 棕色 (brown)",
+    "description": "📝【配方】橡木原木 × 1\n🧪【效果】挖掘急迫 IV (3分)\n🏷【標籤】特調 (special_brew), 棕色 (brown)",
     "frame": "task",
     "announce_to_chat": true,
     "show_toast": true,

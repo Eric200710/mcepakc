@@ -14,7 +14,7 @@
       }
     },
     "title": "三根掃帚·魔法奶油啤酒",
-    "description": "📝【配方】金錠 × 1 + 蜂蜜瓶 × 1 + 牛奶桶 × 1\n🧪【效果】緩降 (2.0分鐘) + 跳躍提升 II (2.0分鐘) + 生命恢復 I (20秒)\n🏷️【標籤】名酒 (famous_liquor), 啤酒 (beer), 黃色 (yellow)",
+    "description": "📝【配方】金錠 × 1 + 蜂蜜瓶 × 1 + 牛奶桶 × 1\n🧪【效果】緩降 (2.0分鐘) + 跳躍提升 II (2.0分鐘) + 生命恢復 I (20秒)\n🏷【標籤】名酒 (famous_liquor), 啤酒 (beer), 黃色 (yellow)",
     "frame": "task",
     "announce_to_chat": true,
     "show_toast": true,

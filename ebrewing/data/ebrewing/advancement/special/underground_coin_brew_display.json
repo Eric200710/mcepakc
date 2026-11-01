@@ -21,7 +21,7 @@
       }
     },
     "title": "地底熔金財寶釀",
-    "description": "📝【配方】鑽石鎬 × 1\n🧪【效果】幸運 II + 急迫 I (1.5分鐘) [財寶特效]\n🏷️【標籤】特調 (special_brew), 財寶 (coin), 黃色 (yellow)",
+    "description": "📝【配方】鑽石鎬 × 1\n🧪【效果】幸運 II + 急迫 I (1.5分鐘) [財寶特效]\n🏷【標籤】特調 (special_brew), 財寶 (coin), 黃色 (yellow)",
     "frame": "task",
     "announce_to_chat": true,
     "show_toast": true,

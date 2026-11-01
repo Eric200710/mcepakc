@@ -14,7 +14,7 @@
       }
     },
     "title": "天使之淚凝露",
-    "description": "📝【配方】糖 × 1 + 烈焰粉 × 2 + 惡魂之淚 × 1\n🧪【效果】生命恢復 II (45秒)\n🏷️【標籤】原版藥水 (potion), regeneration (regeneration), 粉紅色 (pink)",
+    "description": "📝【配方】糖 × 1 + 烈焰粉 × 2 + 惡魂之淚 × 1\n🧪【效果】生命恢復 II (45秒)\n🏷【標籤】原版藥水 (potion), regeneration (regeneration), 粉紅色 (pink)",
     "frame": "task",
     "announce_to_chat": true,
     "show_toast": true,

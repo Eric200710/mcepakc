@@ -12,7 +12,7 @@ particle minecraft:soul_fire_flame ~ ~1 ~ 0.8 1 0.8 0.1 100 normal
 particle minecraft:explosion ~ ~1 ~ 1 1 1 0.1 50 normal
 
 # 3. 在聊天室對全伺服器所有人廣播
-tellraw @a [{"text":"☠️ ","color":"dark_red"},{"selector":"@s","color":"gold","bold":true},{"text":" 燃盡了凋零的力量，形神俱滅...","color":"red"}]
+tellraw @a [{"text":"☠ ","color":"dark_red"},{"selector":"@s","color":"gold","bold":true},{"text":" 燃盡了凋零的力量，形神俱滅...","color":"red"}]
 
 # 4. 擊殺該名玩家
 kill @s

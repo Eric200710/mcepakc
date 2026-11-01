@@ -696,7 +696,7 @@
               "function": "minecraft:set_components",
               "components": {
                 "minecraft:item_name": {
-                  "text": "☠️ 禁忌詛咒：HIM 白眼河豚 ☠️",
+                  "text": "☠ 禁忌詛咒：HIM 白眼河豚 ☠",
                   "color": "dark_red",
                   "bold": true,
                   "underlined": true,

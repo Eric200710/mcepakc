@@ -14,7 +14,7 @@
       }
     },
     "title": "糖霜釀",
-    "description": "📝【配方】糖 × 1 + 糖 × 16\n🧪【效果】速度 I (1.5分鐘)\n🏷️【標籤】sugar_brew (sugar_brew), speed (speed), 淺藍色 (light_blue)",
+    "description": "📝【配方】糖 × 1 + 糖 × 16\n🧪【效果】速度 I (1.5分鐘)\n🏷【標籤】sugar_brew (sugar_brew), speed (speed), 淺藍色 (light_blue)",
     "frame": "task",
     "announce_to_chat": true,
     "show_toast": true,

@@ -21,7 +21,7 @@
       }
     },
     "title": "凋零糟粕",
-    "description": "📝【配方】凋零玫瑰 × 8\n🧪【效果】凋零 VIII (40秒)\n🏷️【標籤】sugar_brew (sugar_brew), wither (wither), decay (decay), 黑色 (black)",
+    "description": "📝【配方】凋零玫瑰 × 8\n🧪【效果】凋零 VIII (40秒)\n🏷【標籤】sugar_brew (sugar_brew), wither (wither), decay (decay), 黑色 (black)",
     "frame": "task",
     "announce_to_chat": true,
     "show_toast": true,

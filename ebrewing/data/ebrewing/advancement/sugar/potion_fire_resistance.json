@@ -14,7 +14,7 @@
       }
     },
     "title": "炙焰焦糖露",
-    "description": "📝【配方】糖 × 1 + 烈焰粉 × 2 + 岩漿球 × 1\n🧪【效果】抗火 I (3.0分鐘)\n🏷️【標籤】原版藥水 (potion), fire_resistance (fire_resistance), 橘色 (orange)",
+    "description": "📝【配方】糖 × 1 + 烈焰粉 × 2 + 岩漿球 × 1\n🧪【效果】抗火 I (3.0分鐘)\n🏷【標籤】原版藥水 (potion), fire_resistance (fire_resistance), 橘色 (orange)",
     "frame": "task",
     "announce_to_chat": true,
     "show_toast": true,

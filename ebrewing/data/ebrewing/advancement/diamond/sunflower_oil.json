@@ -14,7 +14,7 @@
       }
     },
     "title": "太陽神輝光聖油",
-    "description": "📝【配方】鑽石 × 1 + 向日葵 × 16 + 螢石粉 × 16\n🧪【效果】生命恢復 II + 傷害吸收 II + 力量 I + 發光 (2.0分鐘)\n🏷️【標籤】聖物 (sacred), sun (sun), 黃色 (yellow)",
+    "description": "📝【配方】鑽石 × 1 + 向日葵 × 16 + 螢石粉 × 16\n🧪【效果】生命恢復 II + 傷害吸收 II + 力量 I + 發光 (2.0分鐘)\n🏷【標籤】聖物 (sacred), sun (sun), 黃色 (yellow)",
     "frame": "task",
     "announce_to_chat": true,
     "show_toast": true,

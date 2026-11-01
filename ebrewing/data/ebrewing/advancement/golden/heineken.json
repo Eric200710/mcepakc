@@ -21,7 +21,7 @@
       }
     },
     "title": "海尼根星芒拉格",
-    "description": "📝【配方】小麥 × 16 + 螢光莓 × 1\n🧪【效果】幸運 II (3分) + 發光 (1分) + 反胃 (6秒)\n🏷️【標籤】名酒 (famous_liquor), 啤酒 (beer), 綠色 (green)",
+    "description": "📝【配方】小麥 × 16 + 螢光莓 × 1\n🧪【效果】幸運 II (3分) + 發光 (1分) + 反胃 (6秒)\n🏷【標籤】名酒 (famous_liquor), 啤酒 (beer), 綠色 (green)",
     "frame": "task",
     "announce_to_chat": true,
     "show_toast": true,

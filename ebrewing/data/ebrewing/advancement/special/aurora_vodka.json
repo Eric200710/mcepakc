@@ -21,7 +21,7 @@
       }
     },
     "title": "極光碎冰尊爵伏特加",
-    "description": "📝【配方】冰塊 × 1\n🧪【效果】力量 III (5分) + 抗性提升 III (5分) 🈚副作用\n🏷️【標籤】特調 (special_brew), 伏特加 (vodka), 淺藍色 (light_blue)",
+    "description": "📝【配方】冰塊 × 1\n🧪【效果】力量 III (5分) + 抗性提升 III (5分) 🈚副作用\n🏷【標籤】特調 (special_brew), 伏特加 (vodka), 淺藍色 (light_blue)",
     "frame": "task",
     "announce_to_chat": true,
     "show_toast": true,

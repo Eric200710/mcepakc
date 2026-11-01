@@ -21,7 +21,7 @@
       }
     },
     "title": "西伯利亞霜燃烈酒",
-    "description": "📝【配方】地獄疙瘩 × 16\n🧪【效果】力量 II (3分) + 抗火 (5分) + 強烈反胃 (10秒)\n🏷️【標籤】特調 (special_brew), 伏特加 (vodka), 紅色 (red)",
+    "description": "📝【配方】地獄疙瘩 × 16\n🧪【效果】力量 II (3分) + 抗火 (5分) + 強烈反胃 (10秒)\n🏷【標籤】特調 (special_brew), 伏特加 (vodka), 紅色 (red)",
     "frame": "task",
     "announce_to_chat": true,
     "show_toast": true,

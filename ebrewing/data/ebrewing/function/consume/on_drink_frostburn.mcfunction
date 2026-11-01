@@ -10,7 +10,7 @@ playsound minecraft:block.glass.break player @a ~ ~1 ~ 1 1.5
 playsound minecraft:entity.blaze.shoot player @a ~ ~1 ~ 1 0.7
 
 # 3. 動作欄位提示文字
-title @s actionbar {"text":"❄️ 霜燃之血在體內沸騰，開始侵蝕周圍環境！ 🔥","color":"gold","bold":true}
+title @s actionbar {"text":"❄ 霜燃之血在體內沸騰，開始侵蝕周圍環境！ 🔥","color":"gold","bold":true}
 
 
 # ==================== 環境判定區 ====================

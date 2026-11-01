@@ -14,7 +14,7 @@
       }
     },
     "title": "霜滯凝膠冬飲",
-    "description": "📝【配方】糖 × 1 + 烈焰粉 × 2 + 靈魂沙 × 1\n🧪【效果】緩速 IV (20秒)\n🏷️【標籤】原版藥水 (potion), slowness (slowness), 淺灰色 (light_gray)",
+    "description": "📝【配方】糖 × 1 + 烈焰粉 × 2 + 靈魂沙 × 1\n🧪【效果】緩速 IV (20秒)\n🏷【標籤】原版藥水 (potion), slowness (slowness), 淺灰色 (light_gray)",
     "frame": "task",
     "announce_to_chat": true,
     "show_toast": true,

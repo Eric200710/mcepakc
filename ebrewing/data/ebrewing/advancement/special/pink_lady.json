@@ -21,7 +21,7 @@
       }
     },
     "title": "灰雁微醺粉紅佳人",
-    "description": "📝【配方】玫瑰叢 × 16\n🧪【效果】生命提升 (3分) + 挖掘急迫 II (2分) + 反胃 (8秒)\n🏷️【標籤】特調 (special_brew), 伏特加 (vodka), 粉紅色 (pink)",
+    "description": "📝【配方】玫瑰叢 × 16\n🧪【效果】生命提升 (3分) + 挖掘急迫 II (2分) + 反胃 (8秒)\n🏷【標籤】特調 (special_brew), 伏特加 (vodka), 粉紅色 (pink)",
     "frame": "task",
     "announce_to_chat": true,
     "show_toast": true,

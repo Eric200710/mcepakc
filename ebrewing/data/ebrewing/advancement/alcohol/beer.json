@@ -21,7 +21,7 @@
       }
     },
     "title": "經典啤酒",
-    "description": "📝【配方】小麥 × 16\n🧪【效果】抗性提升 (1.5分) + 反胃 (6秒)\n🏷️【標籤】啤酒 (beer), 黃色 (yellow)",
+    "description": "📝【配方】小麥 × 16\n🧪【效果】抗性提升 (1.5分) + 反胃 (6秒)\n🏷【標籤】啤酒 (beer), 黃色 (yellow)",
     "frame": "task",
     "announce_to_chat": true,
     "show_toast": true,

@@ -14,7 +14,7 @@
       }
     },
     "title": "逆煞黑糖煞",
-    "description": "📝【配方】糖 × 1 + 烈焰粉 × 2 + 發酵蜘蛛眼 × 1\n🧪【效果】瞬間傷害 II\n🏷️【標籤】原版藥水 (potion), harming (harming), 紫色 (purple)",
+    "description": "📝【配方】糖 × 1 + 烈焰粉 × 2 + 發酵蜘蛛眼 × 1\n🧪【效果】瞬間傷害 II\n🏷【標籤】原版藥水 (potion), harming (harming), 紫色 (purple)",
     "frame": "task",
     "announce_to_chat": true,
     "show_toast": true,

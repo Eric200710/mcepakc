@@ -14,7 +14,7 @@
       }
     },
     "title": "破夜極光蜜液",
-    "description": "📝【配方】糖 × 1 + 烈焰粉 × 2 + 金蘿蔔 × 1\n🧪【效果】夜視 I (3.0分鐘)\n🏷️【標籤】原版藥水 (potion), night_vision (night_vision), 藍色 (blue)",
+    "description": "📝【配方】糖 × 1 + 烈焰粉 × 2 + 金蘿蔔 × 1\n🧪【效果】夜視 I (3.0分鐘)\n🏷【標籤】原版藥水 (potion), night_vision (night_vision), 藍色 (blue)",
     "frame": "task",
     "announce_to_chat": true,
     "show_toast": true,

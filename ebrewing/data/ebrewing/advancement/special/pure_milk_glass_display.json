@@ -21,7 +21,7 @@
       }
     },
     "title": "香醇淬煉牛乳",
-    "description": "📝【配方】牛奶桶 × 1\n🧪【效果】生命提升 I + 傷害抗性 I (1.5分鐘) [清除一切不良狀態]\n🏷️【標籤】特調 (special_brew), 牛乳 (milk), 白色 (white)",
+    "description": "📝【配方】牛奶桶 × 1\n🧪【效果】生命提升 I + 傷害抗性 I (1.5分鐘) [清除一切不良狀態]\n🏷【標籤】特調 (special_brew), 牛乳 (milk), 白色 (white)",
     "frame": "task",
     "announce_to_chat": true,
     "show_toast": true,

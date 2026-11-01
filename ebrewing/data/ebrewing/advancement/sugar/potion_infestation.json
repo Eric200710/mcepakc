@@ -14,7 +14,7 @@
       }
     },
     "title": "寄生蝕髓濃漿",
-    "description": "📝【配方】糖 × 1 + 烈焰粉 × 2 + 鵝卵石 × 1\n🧪【效果】寄生 I (1.5分鐘)\n🏷️【標籤】原版藥水 (potion), infestation (infestation), 灰色 (gray)",
+    "description": "📝【配方】糖 × 1 + 烈焰粉 × 2 + 鵝卵石 × 1\n🧪【效果】寄生 I (1.5分鐘)\n🏷【標籤】原版藥水 (potion), infestation (infestation), 灰色 (gray)",
     "frame": "task",
     "announce_to_chat": true,
     "show_toast": true,

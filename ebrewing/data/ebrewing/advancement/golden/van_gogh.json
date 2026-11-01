@@ -21,7 +21,7 @@
       }
     },
     "title": "梵谷的瘋狂調色盤",
-    "description": "📝【配方】短草 × 16 + 藍晶石 × 1\n🧪【效果】挖掘急迫 III (2分) + 發光 (1分) + 超強眩暈 (20秒)\n🏷️【標籤】名酒 (famous_liquor), 苦艾酒 (absinthe), 綠色 (green)",
+    "description": "📝【配方】短草 × 16 + 藍晶石 × 1\n🧪【效果】挖掘急迫 III (2分) + 發光 (1分) + 超強眩暈 (20秒)\n🏷【標籤】名酒 (famous_liquor), 苦艾酒 (absinthe), 綠色 (green)",
     "frame": "task",
     "announce_to_chat": true,
     "show_toast": true,

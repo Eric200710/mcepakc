@@ -19,6 +19,6 @@ tag @s add drank_godwither
 schedule function ebrewing:godwither2 6000t append
 
 # 6. 畫面文字提示（新版 actionbar 語法）
-title @s actionbar {"text":"☠️ 凋零與古神的低語在腦海迴盪...毀滅倒數開始","color":"dark_red","bold":true}
+title @s actionbar {"text":"☠ 凋零與古神的低語在腦海迴盪...毀滅倒數開始","color":"dark_red","bold":true}
 
 effect give @s minecraft:strength 300 24

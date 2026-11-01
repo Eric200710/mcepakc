@@ -14,7 +14,7 @@
       }
     },
     "title": "幽紫劇毒甜酒",
-    "description": "📝【配方】糖 × 1 + 烈焰粉 × 2 + 蜘蛛眼 × 1\n🧪【效果】中毒 II (20秒)\n🏷️【標籤】原版藥水 (potion), poison (poison), 綠色 (green)",
+    "description": "📝【配方】糖 × 1 + 烈焰粉 × 2 + 蜘蛛眼 × 1\n🧪【效果】中毒 II (20秒)\n🏷【標籤】原版藥水 (potion), poison (poison), 綠色 (green)",
     "frame": "task",
     "announce_to_chat": true,
     "show_toast": true,

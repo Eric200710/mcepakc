@@ -21,7 +21,7 @@
       }
     },
     "title": "威士忌",
-    "description": "📝【配方】乾草塊 × 2\n🧪【效果】力量 II (4分) + 抗火 (4分) + 反胃 (5秒)\n🏷️【標籤】威士忌 (whiskey), 棕色 (brown)",
+    "description": "📝【配方】乾草塊 × 2\n🧪【效果】力量 II (4分) + 抗火 (4分) + 反胃 (5秒)\n🏷【標籤】威士忌 (whiskey), 棕色 (brown)",
     "frame": "task",
     "announce_to_chat": true,
     "show_toast": true,

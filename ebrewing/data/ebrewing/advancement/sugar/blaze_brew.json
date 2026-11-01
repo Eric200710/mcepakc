@@ -21,7 +21,7 @@
       }
     },
     "title": "烈焰粉釀",
-    "description": "📝【配方】糖 × 1 + 烈焰粉 × 16\n🧪【效果】力量 I (1.5分鐘)\n🏷️【標籤】sugar_brew (sugar_brew), fire (fire), 黃色 (yellow)",
+    "description": "📝【配方】糖 × 1 + 烈焰粉 × 16\n🧪【效果】力量 I (1.5分鐘)\n🏷【標籤】sugar_brew (sugar_brew), fire (fire), 黃色 (yellow)",
     "frame": "task",
     "announce_to_chat": true,
     "show_toast": true,

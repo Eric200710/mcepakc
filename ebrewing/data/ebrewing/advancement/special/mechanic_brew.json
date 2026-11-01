@@ -21,7 +21,7 @@
       }
     },
     "title": "機械匠的私釀",
-    "description": "📝【配方】鐵磚 × 2\n🧪【效果】急迫 I + 傷害抗性 I (1.5分鐘) [帶有神祕技能]\n🏷️【標籤】特調 (special_brew), 灰色 (gray)",
+    "description": "📝【配方】鐵磚 × 2\n🧪【效果】急迫 I + 傷害抗性 I (1.5分鐘) [帶有神祕技能]\n🏷【標籤】特調 (special_brew), 灰色 (gray)",
     "frame": "task",
     "announce_to_chat": true,
     "show_toast": true,

@@ -14,7 +14,7 @@
       }
     },
     "title": "烈焰星辰之髓",
-    "description": "📝【配方】烈焰粉 × 16\n🧪【效果】力量 II + 挖掘急迫 II (2分鐘) + 抗火 (3分鐘)\n🏷️【標籤】傳奇 (legendary), fire (fire), 紅色 (red)",
+    "description": "📝【配方】烈焰粉 × 16\n🧪【效果】力量 II + 挖掘急迫 II (2分鐘) + 抗火 (3分鐘)\n🏷【標籤】傳奇 (legendary), fire (fire), 紅色 (red)",
     "frame": "task",
     "announce_to_chat": true,
     "show_toast": true,

@@ -21,7 +21,7 @@
       }
     },
     "title": "純淨魂光晶露",
-    "description": "📝【配方】附魔之瓶 × 1\n🧪【效果】幸運 I + 村莊英雄 I (1分鐘) [帶有神祕技能]\n🏷️【標籤】特調 (special_brew), 淺藍色 (light_blue)",
+    "description": "📝【配方】附魔之瓶 × 1\n🧪【效果】幸運 I + 村莊英雄 I (1分鐘) [帶有神祕技能]\n🏷【標籤】特調 (special_brew), 淺藍色 (light_blue)",
     "frame": "task",
     "announce_to_chat": true,
     "show_toast": true,

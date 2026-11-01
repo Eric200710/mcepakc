@@ -14,7 +14,7 @@
       }
     },
     "title": "星鋼不壞之劑",
-    "description": "📝【配方】鑽石 × 1 + 鐵砧 × 1\n🧪【效果】抗性提升 V (30秒) 萬象金身！\n🏷️【標籤】傳奇 (legendary), defense (defense), 紫色 (purple)",
+    "description": "📝【配方】鑽石 × 1 + 鐵砧 × 1\n🧪【效果】抗性提升 V (30秒) 萬象金身！\n🏷【標籤】傳奇 (legendary), defense (defense), 紫色 (purple)",
     "frame": "task",
     "announce_to_chat": true,
     "show_toast": true,

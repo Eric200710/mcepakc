@@ -21,7 +21,7 @@
       }
     },
     "title": "斯拉夫經典伏特加 (晶釀)",
-    "description": "📝【配方】馬鈴薯 × 16 + 青金石 × 1\n🧪【效果】急迫 II (2分) + 飽食度滿溢 + 強烈反胃 (8秒)\n🏷️【標籤】名酒 (famous_liquor), 伏特加 (vodka), 青色 (cyan)",
+    "description": "📝【配方】馬鈴薯 × 16 + 青金石 × 1\n🧪【效果】急迫 II (2分) + 飽食度滿溢 + 強烈反胃 (8秒)\n🏷【標籤】名酒 (famous_liquor), 伏特加 (vodka), 青色 (cyan)",
     "frame": "task",
     "announce_to_chat": true,
     "show_toast": true,

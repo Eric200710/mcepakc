@@ -21,7 +21,7 @@
       }
     },
     "title": "落日微醺熱帶特調",
-    "description": "📝【配方】紅沙 × 1\n🧪【效果】夜視 (4分) + 生命提升 II (2分) + 抗火 (2分)\n🏷️【標籤】特調 (special_brew), 橘色 (orange)",
+    "description": "📝【配方】紅沙 × 1\n🧪【效果】夜視 (4分) + 生命提升 II (2分) + 抗火 (2分)\n🏷【標籤】特調 (special_brew), 橘色 (orange)",
     "frame": "task",
     "announce_to_chat": true,
     "show_toast": true,

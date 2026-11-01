@@ -21,7 +21,7 @@
       }
     },
     "title": "凋零聖杯",
-    "description": "📝【配方】地獄之星 × 1 需要凋零糟粕作為基酒\n🧪【效果】力量 XXV (5分鐘)\n🏷️【標籤】特調 (special_brew), wither (wither), 黑色 (black)",
+    "description": "📝【配方】地獄之星 × 1 需要凋零糟粕作為基酒\n🧪【效果】力量 XXV (5分鐘)\n🏷【標籤】特調 (special_brew), wither (wither), 黑色 (black)",
     "frame": "task",
     "announce_to_chat": true,
     "show_toast": true,

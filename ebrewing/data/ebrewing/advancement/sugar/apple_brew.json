@@ -21,7 +21,7 @@
       }
     },
     "title": "金蘋果釀",
-    "description": "📝【配方】糖 × 1 + 金蘋果 × 4\n🧪【效果】生命恢復 II (2.5秒) + 傷害吸收 (10分鐘)\n🏷️【標籤】sugar_brew (sugar_brew), golden (golden), 黃色 (yellow)",
+    "description": "📝【配方】糖 × 1 + 金蘋果 × 4\n🧪【效果】生命恢復 II (2.5秒) + 傷害吸收 (10分鐘)\n🏷【標籤】sugar_brew (sugar_brew), golden (golden), 黃色 (yellow)",
     "frame": "task",
     "announce_to_chat": true,
     "show_toast": true,

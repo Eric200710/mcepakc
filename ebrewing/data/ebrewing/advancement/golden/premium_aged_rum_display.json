@@ -21,7 +21,7 @@
       }
     },
     "title": "皇家莊園陳年朗姆酒",
-    "description": "📝【配方】甘蔗 × 3 + 金錠 × 1\n🧪【效果】力量 II (1.5分鐘) + 速度 I (1.5分鐘) [醇厚宿醉少]\n🏷️【標籤】名酒 (famous_liquor), 朗姆酒 (rum), 黃色 (yellow)",
+    "description": "📝【配方】甘蔗 × 3 + 金錠 × 1\n🧪【效果】力量 II (1.5分鐘) + 速度 I (1.5分鐘) [醇厚宿醉少]\n🏷【標籤】名酒 (famous_liquor), 朗姆酒 (rum), 黃色 (yellow)",
     "frame": "task",
     "announce_to_chat": true,
     "show_toast": true,

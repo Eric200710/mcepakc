@@ -21,7 +21,7 @@
       }
     },
     "title": "絕對蔓越莓·粉紅交響曲",
-    "description": "📝【配方】甜漿果 × 16\n🧪【效果】速度 II (2.5分) + 生命回復 II (30秒) + 反胃 (6秒)\n🏷️【標籤】特調 (special_brew), 伏特加 (vodka), 洋紅色 (magenta)",
+    "description": "📝【配方】甜漿果 × 16\n🧪【效果】速度 II (2.5分) + 生命回復 II (30秒) + 反胃 (6秒)\n🏷【標籤】特調 (special_brew), 伏特加 (vodka), 洋紅色 (magenta)",
     "frame": "task",
     "announce_to_chat": true,
     "show_toast": true,
