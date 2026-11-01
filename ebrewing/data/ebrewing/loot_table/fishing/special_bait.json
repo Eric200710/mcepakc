@@ -2533,7 +2533,7 @@
                   "properties": [
                     {
                       "name": "textures",
-                      "value": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAABAUlEQVR4nO3WrZLCMBDA8U2mKEQRnOgJangcLBrPE/AIpxHnT5+9xwFRBDGYGgwizGLoMIXw0Ztpyf8300k63V2R5stIQJZlviiKUz/P81NbfV9NDzfz+8udkRazEjkrHeIXI68zMtoB+A9WImclclYiZyVy5tVzfvzbk1D+ZUy15iP3BD0FPn8O4px76m5Rl59Ih5ivjYlmCaTp0CttX4np7ACoweBDmoi5JZEW0H1oO+s9PN3L8rx/6PqufqvbK+pqWukQ//ft9WmyZhIKWLt9ICK9Iz8N1tQ/FmIm86uz4p781i4B9+Sx1nQNAAAAAAAAAAAAAAAAAAAAAAAgb+EIZahtPj4yi94AAAAASUVORK5CYII="
+                      "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5MzUxMzE1MjEzMywKICAicHJvZmlsZUlkIiA6ICI5MDczN2E1N2RlYjk0MWYxYTEyMzE1MmJkZmZjMTBmYiIsCiAgInByb2ZpbGVOYW1lIiA6ICJNaW5lU2tpbl8xNCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9mMTQ3NjA3NTlhM2FkNWE5MzJiNDkzMmRmYWNkZmE1YjJkOTQ4NTk4YmU0YTVhMmZmZGI1ZTYyNDE0ODNhNWIxIgogICAgfQogIH0KfQ=="
                     }
                   ]
                 },
@@ -2675,7 +2675,7 @@
                   "properties": [
                     {
                       "name": "textures",
-                      "value": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAABJElEQVR4nO3WMU7DMBSA4WerU9hQGWDo3qEM5QacoDNHYOYQDMw9AnPugWDJ0L0DDM0cdTN6loxCcGmqplIt/5/09OzGdq3XJrGRPTarFydHuJo+GTljVjJnJSGfs4nTyLYAp2AlcyNJyG3dDL6mlcxZyZzV9/z4euxD291+n0Wm988+Yv0h1h+KvkH0e5N9BtRftcnmFiiKwrmVOM3HjEm2AOrirpAhxpx9ARYPC3/Ca+emaUyIXfPaY7rzYyfGm2pt/txG2+3m56Gk7Vg/RDiKdj/fN/+/vu6hz+bDuF3XYkVM5h/wOJvLsvr4lWP0F9SIXevO19zH6JCNXr69yymUr6UptVGtJeRD+cK05vsMAAAAAAAAAAAAAAAAAAAAAAAkR99N8gH6pG24MwAAAABJRU5ErkJggg=="
+                      "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5MzUxMzE5ODg0NywKICAicHJvZmlsZUlkIiA6ICIyM2RjZjc3NWQ5YzQ0MGE1ODc3MjE4ZjU3NzNlMTUzNiIsCiAgInByb2ZpbGVOYW1lIiA6ICJEZWx1c2lvblNrZXRjaCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9iZjYxMDIxY2M3N2EwYWVlNmI2YmU2MmVhNmIzMWE5ZTRjNWNhMmI3MjExZmJhYzg4MGZiZmI3NjBlOGI2MmYzIgogICAgfQogIH0KfQ=="
                     }
                   ]
                 },
