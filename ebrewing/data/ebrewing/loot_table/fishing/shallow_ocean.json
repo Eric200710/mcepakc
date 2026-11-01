@@ -857,7 +857,7 @@
                   "properties": [
                     {
                       "name": "textures",
-                      "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5MzUxMzIwOTUwOSwKICAicHJvZmlsZUlkIiA6ICI4YmM3MjdlYThjZjA0YWUzYTI4MDVhY2YzNjRjMmQyNCIsCiAgInByb2ZpbGVOYW1lIiA6ICJub3RpbnZlbnRpdmUiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzYwNmFiMmFiYzVkZjFkODdjOWM3ZjE5ZjRkZmIwN2UxYTMwZGE2NTQ3YWNhNzVkYmQ5NjgxMzVhNDRjOGZjNiIKICAgIH0KICB9Cn0="
+                      "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5MzUxOTIyMzQxOSwKICAicHJvZmlsZUlkIiA6ICI5ZjJiY2M1M2U4YzM0OTY4YTc5Yzc0NTExYWQ2NmQyYyIsCiAgInByb2ZpbGVOYW1lIiA6ICJLYWJveWlvIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzg4YjU4OWVhMDU0NmZkNTJlOWUzNTg0MzJkMDE5OGI2ZmU4NTc3MjhlZjY3YzU0ZmUyNmJhZmM0NzhiNjUxZDAiCiAgICB9CiAgfQp9"
                     }
                   ]
                 },
@@ -997,7 +997,7 @@
                   "properties": [
                     {
                       "name": "textures",
-                      "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5MzUxMzE1MjEzMywKICAicHJvZmlsZUlkIiA6ICI5MDczN2E1N2RlYjk0MWYxYTEyMzE1MmJkZmZjMTBmYiIsCiAgInByb2ZpbGVOYW1lIiA6ICJNaW5lU2tpbl8xNCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9mMTQ3NjA3NTlhM2FkNWE5MzJiNDkzMmRmYWNkZmE1YjJkOTQ4NTk4YmU0YTVhMmZmZGI1ZTYyNDE0ODNhNWIxIgogICAgfQogIH0KfQ=="
+                      "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5MzUxOTE5MzEyNywKICAicHJvZmlsZUlkIiA6ICIxZmVjOTEzN2Q3ZTM0ODk3YTY5OTY0MGJkMTllMGM0MiIsCiAgInByb2ZpbGVOYW1lIiA6ICJzcGlmZnRvcGlhNiIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8zOWQ2YjU2Zjg5MjE4NjliMGRjZmZhYjlhZGFjYjEzZjZlZGQxMmYyNmQ5NTlkYjQ3ZTUwNjFhNjBhOGYzMTNhIgogICAgfQogIH0KfQ=="
                     }
                   ]
                 },
