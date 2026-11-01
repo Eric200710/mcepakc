@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:player_head",
+      "components": {
+        "minecraft:profile": {
+          "name": "",
+          "id": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "properties": [
+            {
+              "name": "textures",
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmM2MDc3MGVhMDlkZmQ0ZWE1MzA2M2Y2YTM5ZDNiOTVjMDMwZWJiYzQ3YzNlNTgxMDI3MDEyZWJjNDllMTAwMiJ9fX0="
+            }
+          ]
+        }
+      }
+    },
+    "title": "★ 納米藍莓小魚 ★",
+    "description": "🏞【棲息環境】未知海域 (special_bait)\n🏷【生物標籤】fruit, special_bait, fish\n⚖【生成權重】450 (階級顏色: blue)\n📖【生態筆記】葡萄魚的遠親，體型甚至比葡萄魚還要更加迷你，如同一顆深藍色的野生藍莓。",
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true,
+    "hidden": false
+  },
+  "parent": "ebrewing:fish/fish_062",
+  "criteria": {
+    "get_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:player_head",
+            "components": {
+              "minecraft:profile": {
+                "properties": [
+                  {
+                    "name": "textures",
+                    "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmM2MDc3MGVhMDlkZmQ0ZWE1MzA2M2Y2YTM5ZDNiOTVjMDMwZWJiYzQ3YzNlNTgxMDI3MDEyZWJjNDllMTAwMiJ9fX0="
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

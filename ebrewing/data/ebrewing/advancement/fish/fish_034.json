@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:player_head",
+      "components": {
+        "minecraft:profile": {
+          "name": "",
+          "id": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "properties": [
+            {
+              "name": "textures",
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWYwYjVjZTc4MWNmMDE3MjI0YmFjY2Q5ZGUzNjdlNDE2OTFiMzNhZDRkODRjMDNlNDk4NDQwNTIxNTM0NjVhNyJ9fX0="
+            }
+          ]
+        }
+      }
+    },
+    "title": "★ 普通鮭魚 ★",
+    "description": "🏞【棲息環境】清澈溪流 (river)\n🏷【生物標籤】river, salmon, fish\n⚖【生成權重】6000 (階級顏色: gray)\n📖【生態筆記】身形矯健的紅褐色鮭魚，在冰冷的溪流中逆流前行。",
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true,
+    "hidden": false
+  },
+  "parent": "ebrewing:fish/fish_033",
+  "criteria": {
+    "get_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:player_head",
+            "components": {
+              "minecraft:profile": {
+                "properties": [
+                  {
+                    "name": "textures",
+                    "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWYwYjVjZTc4MWNmMDE3MjI0YmFjY2Q5ZGUzNjdlNDE2OTFiMzNhZDRkODRjMDNlNDk4NDQwNTIxNTM0NjVhNyJ9fX0="
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

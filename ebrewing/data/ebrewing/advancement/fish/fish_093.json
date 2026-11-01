@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:player_head",
+      "components": {
+        "minecraft:profile": {
+          "name": "",
+          "id": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "properties": [
+            {
+              "name": "textures",
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjJiNjA3NGQwYzlkNmI4OWE0OTRjZjRmNzQxNTgyODJhNjRlZTIzYmE4YTA3MjU2MzNhZDcwOTMyYWRhMWE4ZiJ9fX0="
+            }
+          ]
+        }
+      }
+    },
+    "title": "👑 傳說之王：深淵絕命藍環皇 👑",
+    "description": "🏞【棲息環境】幽匿深淵死寂 (deep_dark)\n🏷【生物標籤】deep_dark, abyss, fish, king\n⚖【生成權重】1 (階級顏色: dark_red)\n📖【生態筆記】統治深海劇毒領域的恐怖王者！藍環上不斷流動著致命的幽光，所到之處海水都會化為劇毒。",
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true,
+    "hidden": false
+  },
+  "parent": "ebrewing:fish/fish_092",
+  "criteria": {
+    "get_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:player_head",
+            "components": {
+              "minecraft:profile": {
+                "properties": [
+                  {
+                    "name": "textures",
+                    "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjJiNjA3NGQwYzlkNmI4OWE0OTRjZjRmNzQxNTgyODJhNjRlZTIzYmE4YTA3MjU2MzNhZDcwOTMyYWRhMWE4ZiJ9fX0="
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

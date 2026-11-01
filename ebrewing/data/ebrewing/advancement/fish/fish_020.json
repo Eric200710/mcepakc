@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:player_head",
+      "components": {
+        "minecraft:profile": {
+          "name": "",
+          "id": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "properties": [
+            {
+              "name": "textures",
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODhmZWYwMjViOTQ0YTJhMTRiMDg0ZGM1MGI5MmQ2ZGU5OTllNDRkMGJiMDViYmYwOTIzNzgyOTJmN2QyZGJlZiJ9fX0="
+            }
+          ]
+        }
+      }
+    },
+    "title": "★ 萬里遊弋藍鯨 ★",
+    "description": "🏞【棲息環境】深海海溝 (deep_ocean)\n🏷【生物標籤】deep_ocean, leviathan, mammal\n⚖【生成權重】80 (階級顏色: red)\n📖【生態筆記】地球與方塊海洋中體型最為巨大的生命，一聲鯨鳴足以撼動整個深海。",
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true,
+    "hidden": false
+  },
+  "parent": "ebrewing:fish/fish_019",
+  "criteria": {
+    "get_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:player_head",
+            "components": {
+              "minecraft:profile": {
+                "properties": [
+                  {
+                    "name": "textures",
+                    "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODhmZWYwMjViOTQ0YTJhMTRiMDg0ZGM1MGI5MmQ2ZGU5OTllNDRkMGJiMDViYmYwOTIzNzgyOTJmN2QyZGJlZiJ9fX0="
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:player_head",
+      "components": {
+        "minecraft:profile": {
+          "name": "",
+          "id": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "properties": [
+            {
+              "name": "textures",
+              "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImRhdGE6aW1hZ2UvcG5nO2Jhc2U2NCxpVkJPUncwS0dnb0FBQUFOU1VoRVVnQUFBRUFBQUFCQUNBWUFBQUNxYVhIZUFBQUJrVWxFUVZSNG5PM1dzUzlEUVJ3SDhOKzkzRjdYTUpzb1NRZUdXaXBoSUNaaU1ocHMvZ0FKT2pmK0JBc2RqQ1poRWgwTWFxZ0lraWFVeWN6U1JZcmh5YjNrMWZVNWQrOVZKZVcrbitWM3Y3NzN1NzU3Nys2OVkyUXh2elRubTQ2dnIyMGE2L081S1VZOXpDUEhlZlNINUdjbS9Oemt1SEZHL3VzYjhCczhjcHhIanZQSWNSNDVqc252L0czdFBraEdzOE5Cak9ZMnRucFRmclIvekpKOEJkNmE3M1J4ZHRYUjNrTFdOMTllNmZMOHBsWFBSWjlvbmFDMmRibU5yZjZuL1ZmSzFhNXZxcmdReWcxUTJycmN4bGFmcFA5VXF0OS9lbHlrZ2NFRGFqU2VXYWZuMkhBaDBzb0ZmYloxdVkydFBtbi9jbUEyY2M0eDRiMndCRlpXbC8zNnd4MWxoa1lvaktYdHZiWW5PcnN3M2JZRFBEazhaZXBUbCt0YnJaY3h1bVIwUzRnbm1RSEY0bFlRQzRXTnJzNkE2T0JsMUtsZDE0T1lIY3Q4T1JhdGw3RlNydEt2dkFORXpOL2o1bkV2WGpmd1VOeWJHTVhUeWxOUjI3cTh0THRqN014Vy8xMGVUdmR3MExyQnl5bHYrbTg1dlUzMUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUJBenZnQVVoQ2ZJK3BjdERNQUFBQUFTVVZPUks1Q1lJST0ifX19"
+            }
+          ]
+        }
+      }
+    },
+    "title": "👑 傳說之王：濁水狂鱗吳郭皇 👑",
+    "description": "🏞【棲息環境】清澈溪流 (river)\n🏷【生物標籤】river, shallow_ocean, fish, king\n⚖【生成權重】8 (階級顏色: dark_red)\n📖【生態筆記】歷經濁流濁水千萬次沖刷而不滅的太古慈鯛之主！墨黑斑馬重鱗堅不可摧，生命力極端頑強霸道。",
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true,
+    "hidden": false
+  },
+  "parent": "ebrewing:fish/fish_112",
+  "criteria": {
+    "get_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:player_head",
+            "components": {
+              "minecraft:profile": {
+                "properties": [
+                  {
+                    "name": "textures",
+                    "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImRhdGE6aW1hZ2UvcG5nO2Jhc2U2NCxpVkJPUncwS0dnb0FBQUFOU1VoRVVnQUFBRUFBQUFCQUNBWUFBQUNxYVhIZUFBQUJrVWxFUVZSNG5PM1dzUzlEUVJ3SDhOKzkzRjdYTUpzb1NRZUdXaXBoSUNaaU1ocHMvZ0FKT2pmK0JBc2RqQ1poRWgwTWFxZ0lraWFVeWN6U1JZcmh5YjNrMWZVNWQrOVZKZVcrbitWM3Y3NzN1NzU3Nys2OVkyUXh2elRubTQ2dnIyMGE2L081S1VZOXpDUEhlZlNINUdjbS9Oemt1SEZHL3VzYjhCczhjcHhIanZQSWNSNDVqc252L0czdFBraEdzOE5Cak9ZMnRucFRmclIvekpKOEJkNmE3M1J4ZHRYUjNrTFdOMTllNmZMOHBsWFBSWjlvbmFDMmRibU5yZjZuL1ZmSzFhNXZxcmdReWcxUTJycmN4bGFmcFA5VXF0OS9lbHlrZ2NFRGFqU2VXYWZuMkhBaDBzb0ZmYloxdVkydFBtbi9jbUEyY2M0eDRiMndCRlpXbC8zNnd4MWxoa1lvaktYdHZiWW5PcnN3M2JZRFBEazhaZXBUbCt0YnJaY3h1bVIwUzRnbm1RSEY0bFlRQzRXTnJzNkE2T0JsMUtsZDE0T1lIY3Q4T1JhdGw3RlNydEt2dkFORXpOL2o1bkV2WGpmd1VOeWJHTVhUeWxOUjI3cTh0THRqN014Vy8xMGVUdmR3MExyQnl5bHYrbTg1dlUzMUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUJBenZnQVVoQ2ZJK3BjdERNQUFBQUFTVVZPUks1Q1lJST0ifX19"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

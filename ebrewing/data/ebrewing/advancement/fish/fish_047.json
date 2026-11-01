@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:player_head",
+      "components": {
+        "minecraft:profile": {
+          "name": "",
+          "id": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "properties": [
+            {
+              "name": "textures",
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmYxMDY3MTlmYzg1MDBkMzUxN2Y4NmU4NDcwMWIzYzdmMTJkMGNiM2ZhMGViMzQ2ODMyMDE3NGRmNDQxNTYzZSJ9fX0="
+            }
+          ]
+        }
+      }
+    },
+    "title": "★ 4546B 大眼仔 ★",
+    "description": "🏞【棲息環境】潮間淺海 (shallow_ocean)\n🏷【生物標籤】shallow_ocean, subnautica, fish\n⚖【生成權重】450 (階級顏色: blue)\n📖【生態筆記】來自未知外星深海的奇特生物，長著一雙巨大且充滿好奇心的眼睛。",
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true,
+    "hidden": false
+  },
+  "parent": "ebrewing:fish/fish_046",
+  "criteria": {
+    "get_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:player_head",
+            "components": {
+              "minecraft:profile": {
+                "properties": [
+                  {
+                    "name": "textures",
+                    "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmYxMDY3MTlmYzg1MDBkMzUxN2Y4NmU4NDcwMWIzYzdmMTJkMGNiM2ZhMGViMzQ2ODMyMDE3NGRmNDQxNTYzZSJ9fX0="
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

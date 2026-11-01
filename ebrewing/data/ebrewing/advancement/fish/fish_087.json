@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:player_head",
+      "components": {
+        "minecraft:profile": {
+          "name": "",
+          "id": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "properties": [
+            {
+              "name": "textures",
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGFkNjhiNmE5MzYzZGUyMzk2Zjk2N2E1NmMyZTM0YTJkMjNkYjAyZDYxN2RkMWEwZjY1NGE2ZWI3MWIwODc4In19fQ=="
+            }
+          ]
+        }
+      }
+    },
+    "title": "👑 傳說之王：不滅時光腔棘魚王 👑",
+    "description": "🏞【棲息環境】極地黑潮 (cold_ocean)\n🏷【生物標籤】cold_ocean, ancient, fish, king\n⚖【生成權重】1 (階級顏色: dark_red)\n📖【生態筆記】執掌深海時間結界的遠古魚皇，牠的肉體早已在時間之外，超脫了生死輪迴。",
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true,
+    "hidden": false
+  },
+  "parent": "ebrewing:fish/fish_086",
+  "criteria": {
+    "get_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:player_head",
+            "components": {
+              "minecraft:profile": {
+                "properties": [
+                  {
+                    "name": "textures",
+                    "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGFkNjhiNmE5MzYzZGUyMzk2Zjk2N2E1NmMyZTM0YTJkMjNkYjAyZDYxN2RkMWEwZjY1NGE2ZWI3MWIwODc4In19fQ=="
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

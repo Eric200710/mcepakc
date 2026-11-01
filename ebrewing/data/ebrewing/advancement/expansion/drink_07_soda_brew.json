@@ -27,7 +27,7 @@
     "show_toast": true,
     "hidden": false
   },
-  "parent": "ebrewing:expansion",
+  "parent": "ebrewing:expansion/drink_06_alcohol_brew",
   "criteria": {
     "get_item": {
       "trigger": "minecraft:inventory_changed",
