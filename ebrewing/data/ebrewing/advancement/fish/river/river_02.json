@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:player_head",
+      "components": {
+        "minecraft:profile": {
+          "name": "",
+          "id": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "properties": [
+            {
+              "name": "textures",
+              "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5MzUxMzIwOTUwOSwKICAicHJvZmlsZUlkIiA6ICI4YmM3MjdlYThjZjA0YWUzYTI4MDVhY2YzNjRjMmQyNCIsCiAgInByb2ZpbGVOYW1lIiA6ICJub3RpbnZlbnRpdmUiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzYwNmFiMmFiYzVkZjFkODdjOWM3ZjE5ZjRkZmIwN2UxYTMwZGE2NTQ3YWNhNzVkYmQ5NjgxMzVhNDRjOGZjNiIKICAgIH0KICB9Cn0="
+            }
+          ]
+        }
+      }
+    },
+    "title": "★ 吳郭魚 ★",
+    "description": "🎣【釣出條件】淡水清澈溪流\n🏷【生物標籤】river, shallow_ocean, fish\n⚖【生成權重】1500 (階級顏色: white)\n📖【生態筆記】臺灣極具代表性的淡水魚（慈鯛科非鯽），身披灰綠暗黑暗鱗與 6 條明顯的斑馬垂直條帶，並長著寬闊的立體魚嘴。",
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true,
+    "hidden": false
+  },
+  "parent": "ebrewing:fish/river/river_01",
+  "criteria": {
+    "get_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:player_head",
+            "components": {
+              "minecraft:profile": {
+                "properties": [
+                  {
+                    "name": "textures",
+                    "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5MzUxMzIwOTUwOSwKICAicHJvZmlsZUlkIiA6ICI4YmM3MjdlYThjZjA0YWUzYTI4MDVhY2YzNjRjMmQyNCIsCiAgInByb2ZpbGVOYW1lIiA6ICJub3RpbnZlbnRpdmUiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzYwNmFiMmFiYzVkZjFkODdjOWM3ZjE5ZjRkZmIwN2UxYTMwZGE2NTQ3YWNhNzVkYmQ5NjgxMzVhNDRjOGZjNiIKICAgIH0KICB9Cn0="
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

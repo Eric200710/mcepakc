@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:player_head",
+      "components": {
+        "minecraft:profile": {
+          "name": "",
+          "id": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "properties": [
+            {
+              "name": "textures",
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGIwMGVlODAzYmNhODI5ODgwN2FkZDFjZGY4ZTQwMzkwMDU2ZDliYzI3MmIyOWIzZGY2NWYzYjMxY2I5OTY0YSJ9fX0="
+            }
+          ]
+        }
+      }
+    },
+    "title": "👑 傳說之王：深淵迴響碎魂皇 👑",
+    "description": "🎣【釣出條件】幽匿深淵死寂區\n🏷【生物標籤】deep_dark, abyss, fish, king\n⚖【生成權重】2 (階級顏色: dark_red)\n📖【生態筆記】統治遠古邃暗水域的禁忌地獄皇者！巨大的身軀內寄宿著無數被吞噬的靈魂，游動時會引發空間的震顫。",
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true,
+    "hidden": false
+  },
+  "parent": "ebrewing:fish/deep_dark/deep_dark_09",
+  "criteria": {
+    "get_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:player_head",
+            "components": {
+              "minecraft:profile": {
+                "properties": [
+                  {
+                    "name": "textures",
+                    "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGIwMGVlODAzYmNhODI5ODgwN2FkZDFjZGY4ZTQwMzkwMDU2ZDliYzI3MmIyOWIzZGY2NWYzYjMxY2I5OTY0YSJ9fX0="
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

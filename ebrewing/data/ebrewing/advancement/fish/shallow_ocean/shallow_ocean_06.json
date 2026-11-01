@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:player_head",
+      "components": {
+        "minecraft:profile": {
+          "name": "",
+          "id": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "properties": [
+            {
+              "name": "textures",
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWM1NTM0MTc5NGE2YjVkOWU3NDA3Y2M2YzAyN2Y2ZTA2ZWI1ODFiNzg2Yjk1N2I5Y2JhOTc1N2RlOGJiNmYzYyJ9fX0="
+            }
+          ]
+        }
+      }
+    },
+    "title": "★ 大西洋幽靈沙蟹 ★",
+    "description": "🎣【釣出條件】潮間淺海與沙灘\n🏷【生物標籤】shallow_ocean, crab, crustacean\n⚖【生成權重】520 (階級顏色: green)\n📖【生態筆記】外殼呈現沙質白灰色，能在沙灘上以極高速度奔跑如幽靈幻影。",
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true,
+    "hidden": false
+  },
+  "parent": "ebrewing:fish/shallow_ocean/shallow_ocean_05",
+  "criteria": {
+    "get_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:player_head",
+            "components": {
+              "minecraft:profile": {
+                "properties": [
+                  {
+                    "name": "textures",
+                    "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWM1NTM0MTc5NGE2YjVkOWU3NDA3Y2M2YzAyN2Y2ZTA2ZWI1ODFiNzg2Yjk1N2I5Y2JhOTc1N2RlOGJiNmYzYyJ9fX0="
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:player_head",
+      "components": {
+        "minecraft:profile": {
+          "name": "",
+          "id": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "properties": [
+            {
+              "name": "textures",
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2I2MmU5MDRlYjk0ODliNGU4MGQ2NTVlYmFlN2I1Zjc2ODM0MjUwMmY3NTlmZjYwZTg5M2NkNWZmZTcxYmIyZCJ9fX0="
+            }
+          ]
+        }
+      }
+    },
+    "title": "★ 初生螢光小烏賊 ★",
+    "description": "🎣【釣出條件】地下暗河與鐘乳洞\n🏷【生物標籤】underground, glow, squid\n⚖【生成權重】700 (階級顏色: green)\n📖【生態筆記】剛從卵鞘中孵化的小烏賊，全身閃耀著稚嫩而清澈的碧藍光暈。",
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true,
+    "hidden": false
+  },
+  "parent": "ebrewing:fish/underground/underground_03",
+  "criteria": {
+    "get_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:player_head",
+            "components": {
+              "minecraft:profile": {
+                "properties": [
+                  {
+                    "name": "textures",
+                    "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2I2MmU5MDRlYjk0ODliNGU4MGQ2NTVlYmFlN2I1Zjc2ODM0MjUwMmY3NTlmZjYwZTg5M2NkNWZmZTcxYmIyZCJ9fX0="
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

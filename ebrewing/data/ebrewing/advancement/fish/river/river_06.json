@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:player_head",
+      "components": {
+        "minecraft:profile": {
+          "name": "",
+          "id": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "properties": [
+            {
+              "name": "textures",
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjc0OThmODBkZmY5YjdlMmZmMzNkNGQwNzQyNzVhOGY5MTYyYWVlMTA3ZTNmMzM5ZjYyMDUyNjhjMTBlMzJkMiJ9fX0="
+            }
+          ]
+        }
+      }
+    },
+    "title": "★ 櫻花落瓣錦鯉 ★",
+    "description": "🎣【釣出條件】淡水清澈溪流\n🏷【生物標籤】river, cherry, fish\n⚖【生成權重】220 (階級顏色: light_purple)\n📖【生態筆記】常年生活在櫻花樹下的清澈溪流中，鱗片宛如飄落水面的櫻花花瓣。",
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true,
+    "hidden": false
+  },
+  "parent": "ebrewing:fish/river/river_05",
+  "criteria": {
+    "get_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:player_head",
+            "components": {
+              "minecraft:profile": {
+                "properties": [
+                  {
+                    "name": "textures",
+                    "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjc0OThmODBkZmY5YjdlMmZmMzNkNGQwNzQyNzVhOGY5MTYyYWVlMTA3ZTNmMzM5ZjYyMDUyNjhjMTBlMzJkMiJ9fX0="
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

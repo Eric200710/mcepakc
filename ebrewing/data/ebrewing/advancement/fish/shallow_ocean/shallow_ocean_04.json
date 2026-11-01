@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:player_head",
+      "components": {
+        "minecraft:profile": {
+          "name": "",
+          "id": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "properties": [
+            {
+              "name": "textures",
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjkxYjY5ODA0YTk3ZjNlMjJhMWIxNjhjZTYzNzQwZjIwNGNlNzQwZTNhOThjNGQ2ZjRmNmY0YjE4ZDIxMzMwNCJ9fX0="
+            }
+          ]
+        }
+      }
+    },
+    "title": "★ 黑潮小魷魚 ★",
+    "description": "🎣【釣出條件】潮間淺海與沙灘\n🏷【生物標籤】shallow_ocean, squid, ocean\n⚖【生成權重】800 (階級顏色: green)\n📖【生態筆記】好奇心旺盛的小魷魚，遇到驚嚇時會吐出一小團可愛的墨汁。",
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true,
+    "hidden": false
+  },
+  "parent": "ebrewing:fish/shallow_ocean/shallow_ocean_03",
+  "criteria": {
+    "get_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:player_head",
+            "components": {
+              "minecraft:profile": {
+                "properties": [
+                  {
+                    "name": "textures",
+                    "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjkxYjY5ODA0YTk3ZjNlMjJhMWIxNjhjZTYzNzQwZjIwNGNlNzQwZTNhOThjNGQ2ZjRmNmY0YjE4ZDIxMzMwNCJ9fX0="
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

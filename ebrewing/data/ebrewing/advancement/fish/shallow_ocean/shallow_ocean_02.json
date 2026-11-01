@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:player_head",
+      "components": {
+        "minecraft:profile": {
+          "name": "",
+          "id": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "properties": [
+            {
+              "name": "textures",
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTE3MDIzOTkxMzEwM2Y4MzE1OWVkNWU0OTZkNWM3NDkzNGIwNTdkMjA5OTgzZTJlNTE3NTZjMzRlNzUwYWQ3MSJ9fX0="
+            }
+          ]
+        }
+      }
+    },
+    "title": "★ 綠色活力魚 ★",
+    "description": "🎣【釣出條件】潮間淺海與沙灘\n🏷【生物標籤】shallow_ocean, fish\n⚖【生成權重】1200 (階級顏色: white)\n📖【生態筆記】散發著如同初春嫩芽般青翠色彩的魚類，體內蘊含著純淨的海洋生機。",
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true,
+    "hidden": false
+  },
+  "parent": "ebrewing:fish/shallow_ocean/shallow_ocean_01",
+  "criteria": {
+    "get_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:player_head",
+            "components": {
+              "minecraft:profile": {
+                "properties": [
+                  {
+                    "name": "textures",
+                    "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTE3MDIzOTkxMzEwM2Y4MzE1OWVkNWU0OTZkNWM3NDkzNGIwNTdkMjA5OTgzZTJlNTE3NTZjMzRlNzUwYWQ3MSJ9fX0="
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

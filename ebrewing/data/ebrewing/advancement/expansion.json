@@ -27,7 +27,7 @@
     "show_toast": true,
     "hidden": false
   },
-  "parent": "ebrewing:root",
+  "parent": "ebrewing:drinks",
   "criteria": {
     "get_any_drink": {
       "trigger": "minecraft:inventory_changed",

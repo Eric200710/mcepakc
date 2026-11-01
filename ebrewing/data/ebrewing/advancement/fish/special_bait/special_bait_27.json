@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:player_head",
+      "components": {
+        "minecraft:profile": {
+          "name": "",
+          "id": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "properties": [
+            {
+              "name": "textures",
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODYwNjc5ZDA0YmQ3ZTIzMjVmZGYwZDE1ODNlMmMwY2Y4YWQ2NDQ4ZGIwZTU3NjA5NWJjZjI2MDU4ZTU1MzY3OCJ9fX0="
+            }
+          ]
+        }
+      }
+    },
+    "title": "👑 傳說之王：翡翠藤蔓瓜果皇 👑",
+    "description": "🎣【釣出條件】特殊魚餌專用池\n🏷【生物標籤】vegetable, special_bait, fish, king\n⚖【生成權重】4 (階級顏色: dark_red)\n📖【生態筆記】沉澱了整片翠綠大地生機的瓜果魚皇，游動時尾鰭會散落晶瑩的翡翠光點。",
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true,
+    "hidden": false
+  },
+  "parent": "ebrewing:fish/special_bait/special_bait_26",
+  "criteria": {
+    "get_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:player_head",
+            "components": {
+              "minecraft:profile": {
+                "properties": [
+                  {
+                    "name": "textures",
+                    "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODYwNjc5ZDA0YmQ3ZTIzMjVmZGYwZDE1ODNlMmMwY2Y4YWQ2NDQ4ZGIwZTU3NjA5NWJjZjI2MDU4ZTU1MzY3OCJ9fX0="
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}
