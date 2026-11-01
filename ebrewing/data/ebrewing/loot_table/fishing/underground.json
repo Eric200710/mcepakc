@@ -671,6 +671,156 @@
               }
             }
           ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:player_head",
+          "weight": 380,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:item_name": {
+                  "text": "★ 繁花杜鵑綠墨烏賊 ★",
+                  "color": "blue",
+                  "bold": true,
+                  "underlined": true,
+                  "italic": false
+                },
+                "minecraft:lore": [
+                  {
+                    "text": "吸收了繁花洞窟杜鵑花蜜而演化出綠粉斑紋的溫和烏賊。",
+                    "color": "gray",
+                    "italic": true
+                  }
+                ],
+                "minecraft:profile": {
+                  "properties": [
+                    {
+                      "name": "textures",
+                      "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjA4MzFlMDE5YzkwYjA3Zjc1YjIwNTM1NjhiMTg0NzI4MmNjZGQ4MGEzYTA2ODk2M2EwMDRlYTZhM2QzZDM3OCJ9fX0="
+                    }
+                  ]
+                },
+                "minecraft:food": {
+                  "nutrition": 3,
+                  "saturation": 1.2
+                },
+                "minecraft:consumable": {
+                  "consume_seconds": 1.6,
+                  "animation": "eat",
+                  "sound": "entity.generic.eat"
+                },
+                "minecraft:custom_data": {
+                  "ebrewtag": [
+                    "underground",
+                    "lush_caves",
+                    "squid"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:player_head",
+          "weight": 700,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:item_name": {
+                  "text": "★ 初生螢光小烏賊 ★",
+                  "color": "green",
+                  "bold": true,
+                  "underlined": true,
+                  "italic": false
+                },
+                "minecraft:lore": [
+                  {
+                    "text": "剛從卵鞘中孵化的小烏賊，全身閃耀著稚嫩而清澈的碧藍光暈。",
+                    "color": "gray",
+                    "italic": true
+                  }
+                ],
+                "minecraft:profile": {
+                  "properties": [
+                    {
+                      "name": "textures",
+                      "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2I2MmU5MDRlYjk0ODliNGU4MGQ2NTVlYmFlN2I1Zjc2ODM0MjUwMmY3NTlmZjYwZTg5M2NkNWZmZTcxYmIyZCJ9fX0="
+                    }
+                  ]
+                },
+                "minecraft:food": {
+                  "nutrition": 3,
+                  "saturation": 1.2
+                },
+                "minecraft:consumable": {
+                  "consume_seconds": 1.6,
+                  "animation": "eat",
+                  "sound": "entity.generic.eat"
+                },
+                "minecraft:custom_data": {
+                  "ebrewtag": [
+                    "underground",
+                    "glow",
+                    "squid"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:player_head",
+          "weight": 310,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:item_name": {
+                  "text": "★ 氧化銅綠金屬烏賊 ★",
+                  "color": "light_purple",
+                  "bold": true,
+                  "underlined": true,
+                  "italic": false
+                },
+                "minecraft:lore": [
+                  {
+                    "text": "長期在富含銅礦的地下暗河汲取金屬離子，腕足覆蓋著銅綠金屬光澤。",
+                    "color": "gray",
+                    "italic": true
+                  }
+                ],
+                "minecraft:profile": {
+                  "properties": [
+                    {
+                      "name": "textures",
+                      "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTkwMzJhZTRlYzVkN2NlMWJiYjVkZGY0NmYxNzU3OGNkNWM1MDhlMGFjNzA1ZjBjNDE4MDY3NjY0NjE1ZDk3MCJ9fX0="
+                    }
+                  ]
+                },
+                "minecraft:food": {
+                  "nutrition": 3,
+                  "saturation": 1.2
+                },
+                "minecraft:consumable": {
+                  "consume_seconds": 1.6,
+                  "animation": "eat",
+                  "sound": "entity.generic.eat"
+                },
+                "minecraft:custom_data": {
+                  "ebrewtag": [
+                    "underground",
+                    "copper",
+                    "squid"
+                  ]
+                }
+              }
+            }
+          ]
         }
       ]
     }

@@ -944,6 +944,106 @@
               }
             }
           ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:player_head",
+          "weight": 80,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:item_name": {
+                  "text": "★ 萬里遊弋藍鯨 ★",
+                  "color": "red",
+                  "bold": true,
+                  "underlined": true,
+                  "italic": false
+                },
+                "minecraft:lore": [
+                  {
+                    "text": "地球與方塊海洋中體型最為巨大的生命，一聲鯨鳴足以撼動整個深海。",
+                    "color": "gray",
+                    "italic": true
+                  }
+                ],
+                "minecraft:profile": {
+                  "properties": [
+                    {
+                      "name": "textures",
+                      "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODhmZWYwMjViOTQ0YTJhMTRiMDg0ZGM1MGI5MmQ2ZGU5OTllNDRkMGJiMDViYmYwOTIzNzgyOTJmN2QyZGJlZiJ9fX0="
+                    }
+                  ]
+                },
+                "minecraft:food": {
+                  "nutrition": 3,
+                  "saturation": 1.2
+                },
+                "minecraft:consumable": {
+                  "consume_seconds": 1.6,
+                  "animation": "eat",
+                  "sound": "entity.generic.eat"
+                },
+                "minecraft:custom_data": {
+                  "ebrewtag": [
+                    "deep_ocean",
+                    "leviathan",
+                    "mammal"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:player_head",
+          "weight": 190,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:item_name": {
+                  "text": "★ 深海幽藍帝王青蟹 ★",
+                  "color": "yellow",
+                  "bold": true,
+                  "underlined": true,
+                  "italic": false
+                },
+                "minecraft:lore": [
+                  {
+                    "text": "深海海底沉重威嚴的青色霸王蟹，裝甲般的外骨骼無堅不摧。",
+                    "color": "gray",
+                    "italic": true
+                  }
+                ],
+                "minecraft:profile": {
+                  "properties": [
+                    {
+                      "name": "textures",
+                      "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWQ1ZGM4M2Y4NTg1NmM2MTY4ZjIxYmU0ODllNjUyZTUyZGFmOTc5Mzk3NGY3NmI0Y2VjYjVlZjhiN2VjNjI4OSJ9fX0="
+                    }
+                  ]
+                },
+                "minecraft:food": {
+                  "nutrition": 3,
+                  "saturation": 1.2
+                },
+                "minecraft:consumable": {
+                  "consume_seconds": 1.6,
+                  "animation": "eat",
+                  "sound": "entity.generic.eat"
+                },
+                "minecraft:custom_data": {
+                  "ebrewtag": [
+                    "deep_ocean",
+                    "crab",
+                    "emperor"
+                  ]
+                }
+              }
+            }
+          ]
         }
       ]
     }
