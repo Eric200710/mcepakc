@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:player_head",
+      "components": {
+        "minecraft:profile": {
+          "name": "",
+          "id": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "properties": [
+            {
+              "name": "textures",
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjUwZDdhMzAzZDA3MjQyOGU3ZWE5NmE3MzVmMzgyYmNjNzU2NjIyOTcxYjYyZjRlOWFlNDEwNDQ3MTM5Nzc5MiJ9fX0="
+            }
+          ]
+        }
+      }
+    },
+    "title": "★ 浮空以太水母 ★",
+    "description": "🏞【棲息環境】以太萬米雲層 (sky)\n🏷【生物標籤】sky, aether, jellyfish\n⚖【生成權重】280 (階級顏色: light_purple)\n📖【生態筆記】生活在雲端高空的半透明水母，依靠大氣浮力與微風自由翱翔。",
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true,
+    "hidden": false
+  },
+  "parent": "ebrewing:fish",
+  "criteria": {
+    "get_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:player_head",
+            "components": {
+              "minecraft:profile": {
+                "properties": [
+                  {
+                    "name": "textures",
+                    "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjUwZDdhMzAzZDA3MjQyOGU3ZWE5NmE3MzVmMzgyYmNjNzU2NjIyOTcxYjYyZjRlOWFlNDEwNDQ3MTM5Nzc5MiJ9fX0="
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

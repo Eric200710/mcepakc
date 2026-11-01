@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:player_head",
+      "components": {
+        "minecraft:profile": {
+          "name": "",
+          "id": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "properties": [
+            {
+              "name": "textures",
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmFlNDllNzA2YmQ2YTM2N2U2Y2RkNmVhMWYyNDg5NTA3MTYwMWY4N2U0OWRiNGJiMWVhNGY1M2JhNTA2ZjBmYiJ9fX0="
+            }
+          ]
+        }
+      }
+    },
+    "title": "★ 深淵幽光燈籠魚 ★",
+    "description": "🏞【棲息環境】幽匿深淵死寂 (deep_dark)\n🏷【生物標籤】deep_dark, abyssal, fish\n⚖【生成權重】350 (階級顏色: blue)\n📖【生態筆記】在漆黑無光的深海死寂中，懸掛在頭頂的發光腺體引誘著無知獵物。",
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true,
+    "hidden": false
+  },
+  "parent": "ebrewing:fish",
+  "criteria": {
+    "get_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:player_head",
+            "components": {
+              "minecraft:profile": {
+                "properties": [
+                  {
+                    "name": "textures",
+                    "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmFlNDllNzA2YmQ2YTM2N2U2Y2RkNmVhMWYyNDg5NTA3MTYwMWY4N2U0OWRiNGJiMWVhNGY1M2JhNTA2ZjBmYiJ9fX0="
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

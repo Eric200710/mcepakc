@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:player_head",
+      "components": {
+        "minecraft:profile": {
+          "name": "",
+          "id": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "properties": [
+            {
+              "name": "textures",
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDFiNWYxYzQzYWI5MjZlNmQ1NzVkMDc4ZDE3NzIxMzliZDg3Y2Y0NDIxMjEwNjFhMmFjYmZjYThhZDJiYjQ3NyJ9fX0="
+            }
+          ]
+        }
+      }
+    },
+    "title": "布洛克西可樂",
+    "description": "📝【配方】糖 × 4 + 可可豆 × 1\n🧪【效果】speed 1 (39秒)\n🏷【標籤】expansion, soda_brew, red",
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true,
+    "hidden": false
+  },
+  "parent": "ebrewing:expansion",
+  "criteria": {
+    "get_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:player_head",
+            "components": {
+              "minecraft:profile": {
+                "properties": [
+                  {
+                    "name": "textures",
+                    "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDFiNWYxYzQzYWI5MjZlNmQ1NzVkMDc4ZDE3NzIxMzliZDg3Y2Y0NDIxMjEwNjFhMmFjYmZjYThhZDJiYjQ3NyJ9fX0="
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

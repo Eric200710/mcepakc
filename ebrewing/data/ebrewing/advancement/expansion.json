@@ -1,0 +1,43 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:player_head",
+      "components": {
+        "minecraft:profile": {
+          "name": "",
+          "id": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "properties": [
+            {
+              "name": "textures",
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTZkNjhkMGQ0MDc4YzQ1NGRjYmIxZmRmOTI5N2IxYTE1ZjlmNjgyMDNmMDgxYTFjY2MyNDQ1YzkzOTIyNTZhMyJ9fX0="
+            }
+          ]
+        }
+      }
+    },
+    "title": "手搖工坊與經典飲品",
+    "description": "品嚐來自世界各地的精釀啤酒、手搖珍奶、雪頂奶昔與現榨果汁。",
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true,
+    "hidden": false
+  },
+  "parent": "ebrewing:root",
+  "criteria": {
+    "get_any_drink": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:player_head"
+          }
+        ]
+      }
+    }
+  }
+}

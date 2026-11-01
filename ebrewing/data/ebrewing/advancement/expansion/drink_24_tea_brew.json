@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:player_head",
+      "components": {
+        "minecraft:profile": {
+          "name": "",
+          "id": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "properties": [
+            {
+              "name": "textures",
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYThlZmFjMDViMTk5N2VmYjc5MzQ2MjBmNGU4ZmY4ZDZiYWRlNThkNmUyNTI5ZDIyNmQwNjlkMzY0YmE3NGQ0NiJ9fX0="
+            }
+          ]
+        }
+      }
+    },
+    "title": "高山御品杭菊清茶",
+    "description": "📝【配方】蒲公英 × 3 + 糖 × 1\n🧪【效果】saturation 1 (7秒) + speed 1 (30秒)\n🏷【標籤】expansion, tea_brew, yellow",
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true,
+    "hidden": false
+  },
+  "parent": "ebrewing:expansion",
+  "criteria": {
+    "get_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:player_head",
+            "components": {
+              "minecraft:profile": {
+                "properties": [
+                  {
+                    "name": "textures",
+                    "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYThlZmFjMDViMTk5N2VmYjc5MzQ2MjBmNGU4ZmY4ZDZiYWRlNThkNmUyNTI5ZDIyNmQwNjlkMzY0YmE3NGQ0NiJ9fX0="
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

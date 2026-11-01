@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:player_head",
+      "components": {
+        "minecraft:profile": {
+          "name": "",
+          "id": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "properties": [
+            {
+              "name": "textures",
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDkyZDk5ZjgwODQ4Mzk5ZTgzNjU4NTYyYzk5OGU5OTlkMzhiODRmZjM1MTc0NThhZWI1Nzk3MjYzOGNiNjI4YiJ9fX0="
+            }
+          ]
+        }
+      }
+    },
+    "title": "極黑生巧克力奶昔",
+    "description": "📝【配方】牛奶桶 × 1 + 可可豆 × 4 + 糖 × 2\n🧪【效果】resistance 1 (30秒) + speed 1 (49秒)\n🏷【標籤】expansion, shake_brew, dark_red",
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true,
+    "hidden": false
+  },
+  "parent": "ebrewing:expansion",
+  "criteria": {
+    "get_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:player_head",
+            "components": {
+              "minecraft:profile": {
+                "properties": [
+                  {
+                    "name": "textures",
+                    "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDkyZDk5ZjgwODQ4Mzk5ZTgzNjU4NTYyYzk5OGU5OTlkMzhiODRmZjM1MTc0NThhZWI1Nzk3MjYzOGNiNjI4YiJ9fX0="
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

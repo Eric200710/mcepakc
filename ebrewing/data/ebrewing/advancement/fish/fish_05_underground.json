@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:player_head",
+      "components": {
+        "minecraft:profile": {
+          "name": "",
+          "id": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "properties": [
+            {
+              "name": "textures",
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjA4MzFlMDE5YzkwYjA3Zjc1YjIwNTM1NjhiMTg0NzI4MmNjZGQ4MGEzYTA2ODk2M2EwMDRlYTZhM2QzZDM3OCJ9fX0="
+            }
+          ]
+        }
+      }
+    },
+    "title": "★ 繁花杜鵑綠墨烏賊 ★",
+    "description": "🏞【棲息環境】地下鐘乳暗河 (underground)\n🏷【生物標籤】underground, lush_caves, squid\n⚖【生成權重】380 (階級顏色: blue)\n📖【生態筆記】吸收了繁花洞窟杜鵑花蜜而演化出綠粉斑紋的溫和烏賊。",
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true,
+    "hidden": false
+  },
+  "parent": "ebrewing:fish",
+  "criteria": {
+    "get_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:player_head",
+            "components": {
+              "minecraft:profile": {
+                "properties": [
+                  {
+                    "name": "textures",
+                    "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjA4MzFlMDE5YzkwYjA3Zjc1YjIwNTM1NjhiMTg0NzI4MmNjZGQ4MGEzYTA2ODk2M2EwMDRlYTZhM2QzZDM3OCJ9fX0="
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

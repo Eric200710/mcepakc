@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:player_head",
+      "components": {
+        "minecraft:profile": {
+          "name": "",
+          "id": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "properties": [
+            {
+              "name": "textures",
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTZkNjhkMGQ0MDc4YzQ1NGRjYmIxZmRmOTI5N2IxYTE1ZjlmNjgyMDNmMDgxYTFjY2MyNDQ1YzkzOTIyNTZhMyJ9fX0="
+            }
+          ]
+        }
+      }
+    },
+    "title": "A&W 麥根沙士",
+    "description": "📝【配方】糖 × 4 + 甜莓 × 2 + potion × 1\n🧪【效果】speed 1 (39秒) + saturation 1 (5秒)\n🏷【標籤】expansion, soda_brew, gold",
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true,
+    "hidden": false
+  },
+  "parent": "ebrewing:expansion",
+  "criteria": {
+    "get_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:player_head",
+            "components": {
+              "minecraft:profile": {
+                "properties": [
+                  {
+                    "name": "textures",
+                    "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTZkNjhkMGQ0MDc4YzQ1NGRjYmIxZmRmOTI5N2IxYTE1ZjlmNjgyMDNmMDgxYTFjY2MyNDQ1YzkzOTIyNTZhMyJ9fX0="
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

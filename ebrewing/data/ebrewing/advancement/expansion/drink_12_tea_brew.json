@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:player_head",
+      "components": {
+        "minecraft:profile": {
+          "name": "",
+          "id": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "properties": [
+            {
+              "name": "textures",
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTRjNDQ3MzQ1MTIxMTgwZWVjOWUyNzVlZTliNDkzZDBiYzIyYTNkOGNkZDM3ZjM3YmQ1YTU5ZjMxNTY4ZmE1MCJ9fX0="
+            }
+          ]
+        }
+      }
+    },
+    "title": "經典黑糖珍珠鮮奶",
+    "description": "📝【配方】牛奶桶 × 1 + 糖 × 3 + 小麥 × 1\n🧪【效果】resistance 1 (30秒) + speed 1 (36秒) + saturation 1 (3秒)\n🏷【標籤】expansion, tea_brew, gold",
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true,
+    "hidden": false
+  },
+  "parent": "ebrewing:expansion",
+  "criteria": {
+    "get_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:player_head",
+            "components": {
+              "minecraft:profile": {
+                "properties": [
+                  {
+                    "name": "textures",
+                    "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTRjNDQ3MzQ1MTIxMTgwZWVjOWUyNzVlZTliNDkzZDBiYzIyYTNkOGNkZDM3ZjM3YmQ1YTU5ZjMxNTY4ZmE1MCJ9fX0="
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}
