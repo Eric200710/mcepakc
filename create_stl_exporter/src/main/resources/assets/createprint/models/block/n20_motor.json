@@ -1,0 +1,5 @@
+{
+  "loader": "neoforge:obj",
+  "model": "createprint:models/block/n20_motor.obj",
+  "flip_v": true
+}

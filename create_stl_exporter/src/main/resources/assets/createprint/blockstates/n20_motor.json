@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "axis=y": { "model": "createprint:block/n20_motor" },
+    "axis=x": { "model": "createprint:block/n20_motor", "x": 90, "y": 90 },
+    "axis=z": { "model": "createprint:block/n20_motor", "x": 90 }
+  }
+}

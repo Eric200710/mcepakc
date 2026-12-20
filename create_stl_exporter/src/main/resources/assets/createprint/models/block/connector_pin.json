@@ -1,0 +1,34 @@
+{
+  "textures": {
+    "all": "minecraft:block/diamond_block",
+    "particle": "minecraft:block/diamond_block"
+  },
+  "elements": [
+    {
+      "from": [0, 0, 0],
+      "to": [16, 3.2, 16],
+      "faces": {
+        "north": {"texture": "#all"}, "south": {"texture": "#all"},
+        "east": {"texture": "#all"}, "west": {"texture": "#all"},
+        "up": {"texture": "#all"}, "down": {"texture": "#all"}
+      }
+    },
+    {
+      "from": [2.4, 3.2, 2.4],
+      "to": [13.6, 12.8, 13.6],
+      "faces": {
+        "north": {"texture": "#all"}, "south": {"texture": "#all"},
+        "east": {"texture": "#all"}, "west": {"texture": "#all"}
+      }
+    },
+    {
+      "from": [0, 12.8, 0],
+      "to": [16, 16, 16],
+      "faces": {
+        "north": {"texture": "#all"}, "south": {"texture": "#all"},
+        "east": {"texture": "#all"}, "west": {"texture": "#all"},
+        "up": {"texture": "#all"}, "down": {"texture": "#all"}
+      }
+    }
+  ]
+}

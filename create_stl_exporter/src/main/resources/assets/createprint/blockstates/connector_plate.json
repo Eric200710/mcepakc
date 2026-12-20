@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "axis=y": { "model": "createprint:block/connector_plate" },
+    "axis=x": { "model": "createprint:block/connector_plate", "x": 90, "y": 90 },
+    "axis=z": { "model": "createprint:block/connector_plate", "x": 90 }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "itemGroup.createprint": "動力機械 3D 列印",
+  "block.createprint.connector_pin": "3D 列印連接口方塊",
+  "block.createprint.connector_plate": "3D 列印上下連接殼方塊",
+  "block.createprint.stl_structure_block": "STL 結構匯出方塊",
+  "block.createprint.n20_motor": "N20 減速馬達 (1:150)"
+}

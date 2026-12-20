@@ -1,0 +1,7 @@
+{
+  "itemGroup.createprint": "Create 3D Print",
+  "block.createprint.connector_pin": "3D Print Connector Pin",
+  "block.createprint.connector_plate": "3D Print Connector Plate",
+  "block.createprint.stl_structure_block": "STL Structure Exporter Block",
+  "block.createprint.n20_motor": "N20 Geared Motor (1:150)"
+}
